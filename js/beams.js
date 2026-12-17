@@ -7,6 +7,7 @@ export function buildPath(from, to) {
 export function mountBeams(hero) {
   const svg = hero.querySelector('.hero__beams');
   const race = hero.querySelector('.race');
+  if (!svg || !race) return; // v6 hero uses the anatomy figure instead of the beam card
   const grid = race.parentElement;
   const gateway = svg.querySelector('.gateway');
   const radius = Number(gateway.querySelector('circle').getAttribute('r'));
