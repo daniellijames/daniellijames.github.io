@@ -1,0 +1,174 @@
+{
+  "gpus": [
+    {
+      "id": "h100-sxm",
+      "label": "80 GB datacentre (H100 SXM)",
+      "vram_gb": 80,
+      "mem_bw_gbs": 3350,
+      "bf16_tflops_dense": 989.5,
+      "rent_usd_h": [
+        4.39,
+        3.33
+      ],
+      "rent_providers": [
+        "RunPod on-demand",
+        "Vast.ai median"
+      ],
+      "buy_usd": 36125,
+      "buy_basis": "per-GPU share of a complete 8-GPU HGX H100 server listed at $289,000 (GYGO, Vipera listing 2026-10-13); other listings $285,000 to $320,000",
+      "tdp_w": 700,
+      "source_url": [
+        "https://www.runpod.io/pricing",
+        "https://vast.ai/pricing",
+        "https://gygo.com/buy/",
+        "https://www.theserverstore.com/supermicro-as-8125gs-tnhr-8x-h100-sxm5-gpu-server"
+      ],
+      "retrieved": "2026-12-12",
+      "verified": true,
+      "host_usd": 0
+    },
+    {
+      "id": "h200-sxm",
+      "label": "141 GB datacentre (H200 SXM)",
+      "vram_gb": 141,
+      "mem_bw_gbs": 4800,
+      "bf16_tflops_dense": 989.5,
+      "rent_usd_h": [
+        5.29,
+        4.61
+      ],
+      "rent_providers": [
+        "RunPod on-demand",
+        "Vast.ai median"
+      ],
+      "buy_usd": 40066,
+      "buy_basis": "per-GPU share of Supermicro's SYS-821GE-TNHR starting price of $320,528.23 (Supermicro eStore)",
+      "tdp_w": 700,
+      "source_url": [
+        "https://www.runpod.io/pricing",
+        "https://vast.ai/pricing",
+        "https://store.supermicro.com/us_en/8u-gpu-superserver-sys-821ge-tnhr.html",
+        "https://mulligancompute.com/prices/hgx-h200-server-price/"
+      ],
+      "retrieved": "2026-12-12",
+      "verified": true,
+      "host_usd": 0
+    },
+    {
+      "id": "rtx6000-ada",
+      "label": "48 GB workstation (RTX 6000 Ada)",
+      "vram_gb": 48,
+      "mem_bw_gbs": 960,
+      "bf16_tflops_dense": 364.2,
+      "rent_usd_h": [
+        1.09,
+        0.67
+      ],
+      "rent_providers": [
+        "RunPod on-demand",
+        "Vast.ai median"
+      ],
+      "buy_usd": 7162,
+      "buy_basis": "lowest new in-stock price across 10 stores, checked 2026-12-08 (Deal.ai); new listings run $7,162 to $9,770",
+      "tdp_w": 300,
+      "source_url": [
+        "https://www.runpod.io/pricing",
+        "https://vast.ai/pricing",
+        "https://deal.ai/p/nvidia-rtx-6000-ada-48gb-gddr6-graphics-card-6b1587d7a3938e924921c8c3",
+        "https://www.newegg.com/p/pl?d=rtx+6000+ada+48gb"
+      ],
+      "retrieved": "2026-12-12",
+      "verified": true,
+      "host_usd": 2500
+    },
+    {
+      "id": "rtx5090",
+      "label": "32 GB consumer (RTX 5090)",
+      "vram_gb": 32,
+      "mem_bw_gbs": 1792,
+      "bf16_tflops_dense": 209.5,
+      "rent_usd_h": [
+        1.39,
+        0.65
+      ],
+      "rent_providers": [
+        "RunPod on-demand",
+        "Vast.ai median"
+      ],
+      "buy_usd": 7100,
+      "buy_basis": "lowest new in-stock street price from a store, 2026-12-12 (rtx.live); launch MSRP was $1,999 but cards do not sell near it",
+      "tdp_w": 575,
+      "source_url": [
+        "https://www.runpod.io/pricing",
+        "https://vast.ai/pricing",
+        "https://rtx.live/gpus/geforce-rtx-5090",
+        "https://gpustories.com/prices/rtx-50-series/"
+      ],
+      "retrieved": "2026-12-12",
+      "verified": true,
+      "host_usd": 2500
+    }
+  ],
+  "models": [
+    {
+      "id": "llama31-8b",
+      "label": "Llama 3.1 8B",
+      "params_b": 8.0,
+      "active_b": 8.0,
+      "layers": 32,
+      "kv_heads": 8,
+      "head_dim": 128,
+      "max_ctx": 131072,
+      "source_url": [
+        "https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct",
+        "https://huggingface.co/unsloth/Llama-3.1-8B-Instruct"
+      ],
+      "retrieved": "2026-12-12"
+    },
+    {
+      "id": "qwen3-32b",
+      "label": "Qwen3 32B",
+      "params_b": 32.8,
+      "active_b": 32.8,
+      "layers": 64,
+      "kv_heads": 8,
+      "head_dim": 128,
+      "max_ctx": 131072,
+      "ctx_note": "32,768 native; 131,072 with YaRN",
+      "source_url": [
+        "https://huggingface.co/Qwen/Qwen3-32B/blob/main/config.json"
+      ],
+      "retrieved": "2026-12-12"
+    },
+    {
+      "id": "llama33-70b",
+      "label": "Llama 3.3 70B",
+      "params_b": 70.0,
+      "active_b": 70.0,
+      "layers": 80,
+      "kv_heads": 8,
+      "head_dim": 128,
+      "max_ctx": 131072,
+      "source_url": [
+        "https://huggingface.co/meta-llama/Llama-3.3-70B-Instruct",
+        "https://huggingface.co/unsloth/Llama-3.3-70B-Instruct"
+      ],
+      "retrieved": "2026-12-12"
+    },
+    {
+      "id": "qwen3-30b-a3b",
+      "label": "Qwen3 30B-A3B (MoE)",
+      "params_b": 30.5,
+      "active_b": 3.3,
+      "layers": 48,
+      "kv_heads": 4,
+      "head_dim": 128,
+      "max_ctx": 131072,
+      "ctx_note": "32,768 native; 131,072 with YaRN",
+      "source_url": [
+        "https://huggingface.co/Qwen/Qwen3-30B-A3B/resolve/main/config.json"
+      ],
+      "retrieved": "2026-12-12"
+    }
+  ]
+}

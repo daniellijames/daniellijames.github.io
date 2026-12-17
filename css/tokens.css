@@ -1,0 +1,45 @@
+/* Hallmark tokens · theme: Slate (palette A) · see site.css stamp */
+:root {
+  color-scheme: dark;
+  --space-3xs: 2px; --space-2xs: 4px; --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 96px; --space-4xl: 144px;
+  --text-xs: 0.8125rem; --text-sm: 0.875rem; --text-md: 1.0625rem; --text-lg: 1.25rem; --text-xl: 1.5625rem; --text-2xl: 1.953rem; --text-3xl: 2.441rem;
+  --text-display-s: clamp(2.25rem, 3vw + 0.75rem, 3.25rem); --text-display: clamp(2.5rem, 3.4vw + 0.75rem, 4.25rem);
+  --text-section: clamp(1.875rem, 2vw + 1rem, 3rem); --text-title: clamp(1.25rem, 0.6vw + 0.95rem, 1.5rem); --text-lead: clamp(1.125rem, 0.3vw + 1rem, 1.3125rem);
+  --text-stat: clamp(1.5rem, 6cqi, 2.75rem);
+  --text-figure-phone: clamp(2rem, 9vw, 2.75rem);
+  --text-race: clamp(2.25rem, 3vw + 1rem, 4rem);
+  --text-figure: clamp(2.25rem, 2.2vw + 1.25rem, 3.25rem);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1); --ease-in: cubic-bezier(0.7, 0, 0.84, 0); --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-micro: 120ms; --dur-short: 220ms; --dur-long: 420ms;
+  --color-error: oklch(70% 0.16 27); --color-success: oklch(78% 0.13 155);
+  --container: 1312px; --gutter: 64px; --gap-columns: 32px; --section-gap-s: 96px; --section-gap: 136px; --section-gap-l: 168px;
+  --z-base: 1; --z-raised: 10; --z-sticky-nav: 300;
+  /* palette A: neutral slate, steel blue */
+  --color-paper: oklch(16% 0.012 260); --color-paper-2: oklch(20.5% 0.014 260); --color-paper-3: oklch(24.5% 0.016 260);
+  --color-paper-deep: oklch(13% 0.012 260);
+  --color-ink: oklch(96% 0.005 250); --color-ink-2: oklch(85% 0.01 250); --color-muted: oklch(76% 0.015 250);
+  --color-rule: oklch(30% 0.018 260); --color-rule-2: oklch(39% 0.02 258); --rule-blueprint: oklch(96% 0.005 250 / 0.04);
+  --color-accent: oklch(72% 0.13 240); --color-accent-2: oklch(72% 0.13 240); --color-accent-ink: oklch(16% 0.02 260);
+  --color-live: oklch(78% 0.13 155); --color-focus: oklch(80% 0.12 240); --color-bar-off: oklch(57% 0.02 250);
+  --lane-wait: oklch(61% 0.015 250); --lane-decode: oklch(78% 0.13 155 / 0.8);
+  --font-display: "Geist", ui-sans-serif, system-ui, sans-serif; --font-body: "Geist", ui-sans-serif, system-ui, sans-serif;
+  --font-figure: "Instrument Serif", ui-serif, Georgia, serif; --font-outlier: "Geist Mono", ui-monospace, monospace;
+  --radius-card: 14px; --radius-ctl: 10px; --radius-pill: 999px; --rule-hair: 1px;
+  --tracking-display: -0.03em; --display-weight: 600;
+  --chrome-h: 72px; --head-h: 2.75rem; --head-h-phone: 2.5rem; --tap-min: 44px;
+  --cost-api: oklch(57% 0.02 250); --cost-rent: oklch(67% 0.02 250); --cost-own: oklch(80% 0.02 250);
+  --hero-step: 75ms; --hero-enter: 450ms; --hero-pulse: 380ms;
+}
+:root {
+  --beam-grid: oklch(39% 0.02 258 / .4);
+  --color-clear: transparent;
+  --color-mask: #000;
+  --spotlight: oklch(72% 0.13 240 / .09);
+  --beam-cycle: 6s;
+  --story-stage-height: 640px;
+  --story-diagram-height: 330px;
+  --story-mobile-height: 320px;
+  --story-mobile-final-height: 560px;
+  --audit-size: 280px;
+  --grid-size: 56px;
+}

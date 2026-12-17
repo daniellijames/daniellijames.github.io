@@ -1,0 +1,548 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daniel Li James, AI Platform Engineer</title>
+<meta name="description" content="AI platform engineer. I run the layer between a company and its AI models: one gateway, checked agents, and self-hosted LLMs where the numbers say so.">
+<link rel="preload" href="fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/site.css">
+<script type="module" src="js/race.js" blocking="render"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="progress" aria-hidden="true"><div class="progress__fill"></div><i class="progress__head"></i></div>
+
+<header class="bar">
+  <div class="container bar__in">
+    <a class="mark" href="#top">Daniel Li James</a>
+    <nav aria-label="Primary">
+      <ul class="bar__links">
+        <li><a href="#work">Work</a></li>
+        <li><a href="#what">What I do</a></li>
+        <li><a href="#deep">For engineers</a></li>
+        <li><a href="https://github.com/daniellijames">GitHub</a></li>
+        <li><a class="bar__cta" href="https://www.linkedin.com/in/daniel-li-james/">Message me</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <!-- 1. Hero -->
+  <section class="hero" id="top">
+    <div class="hero__depth" aria-hidden="true"></div><svg class="hero__beams" viewBox="0 0 1400 800" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="beam-gradient"><stop class="beam-stop-clear"/><stop offset=".65" class="beam-stop-cold"/><stop offset=".9" class="beam-stop-accent"/><stop offset="1" class="beam-stop-clear"/></linearGradient></defs><g class="beam beam--0"><path class="beam__base" d="M 400 0 Q 950 0 1000 190"/><path class="beam__pulse" pathLength="100" d="M 400 0 Q 950 0 1000 190"/></g><g class="beam beam--1"><path class="beam__base" d="M 650 0 Q 1000 20 1000 190"/><path class="beam__pulse" pathLength="100" d="M 650 0 Q 1000 20 1000 190"/></g><g class="beam beam--2"><path class="beam__base" d="M 900 0 Q 1100 60 1000 190"/><path class="beam__pulse" pathLength="100" d="M 900 0 Q 1100 60 1000 190"/></g><g class="beam beam--3"><path class="beam__base" d="M 1200 0 Q 1150 120 1000 190"/><path class="beam__pulse" pathLength="100" d="M 1200 0 Q 1150 120 1000 190"/></g><g class="beam beam--4"><path class="beam__base" d="M 1400 60 Q 1200 170 1000 190"/><path class="beam__pulse" pathLength="100" d="M 1400 60 Q 1200 170 1000 190"/></g><g class="beam beam--5"><path class="beam__base" d="M 1400 180 Q 1200 250 1000 190"/><path class="beam__pulse" pathLength="100" d="M 1400 180 Q 1200 250 1000 190"/></g><g class="beam beam--6"><path class="beam__base" d="M 1400 320 Q 1150 330 1000 190"/><path class="beam__pulse" pathLength="100" d="M 1400 320 Q 1150 330 1000 190"/></g><g class="gateway" transform="translate(1000 190)"><circle r="42"/><circle class="gateway__inner" r="28.5"/><text y="4" text-anchor="middle">gateway</text></g><g class="beam beam--trunk"><path class="beam__base" d="M 1000 232 Q 1000 251 1000 270"/><path class="beam__pulse" pathLength="100" d="M 1000 232 Q 1000 251 1000 270"/></g></svg>
+    <div class="container hero__grid">
+      <div class="hero__id">
+        <p class="role">AI Platform Engineer <span>Gateways, agents and self-hosted LLMs</span></p>
+        <h1>I run the layer between a company and its AI models.</h1>
+        <p class="lead">I keep a company's AI usable: one gateway every person and agent goes through, agents checked before they ship, and models on your own GPUs only where the numbers say so. I run this today for two companies in India and the US.</p>
+        <div class="hero__contact">
+          <div class="actions">
+            <a class="btn btn--primary" data-visual href="https://www.linkedin.com/in/daniel-li-james/"><span class="live-dot" aria-hidden="true"></span>Message me on LinkedIn</a>
+            <a class="btn btn--ghost" href="#work">See the work</a>
+          </div>
+          <p class="hero__availability">Open to senior AI platform roles, remote. Based in India, open to relocating to the UAE.</p>
+        </div>
+        <div class="hero__stats">
+          <dl class="scope">
+            <div><dt>Tokens a month</dt><dd class="fig">8 to <span data-count-to="10">10</span> billion</dd><dd class="tag">estimated team usage</dd></div>
+            <div><dt>Long conversations at once</dt><dd class="fig"><span data-count-to="22">22</span></dd><dd class="tag">full 128K-token context, capacity on our GPUs</dd></div>
+            <div><dt>Team I lead</dt><dd class="fig">about <span data-count-to="10">10</span></dd><dd class="tag">engineers and designers, India and US</dd></div>
+          </dl>
+          <p class="hero__numbers-note">Every number on this page says whether it was measured or estimated.</p>
+        </div>
+      </div>
+
+      <figure class="race" data-race>
+        <figcaption class="race__head">Same 107K-token document, about a 200-page contract, asked twice.</figcaption>
+        <div class="race__row">
+          <p class="race__label">Without prefix caching</p>
+          <div class="race__bar"><i data-bar="8.7" class="w-full"></i></div>
+          <p class="race__num"><span data-clock="8.7">8.7</span> s</p>
+        </div>
+        <div class="race__row race__row--win">
+          <p class="race__label">With prefix caching</p>
+          <div class="race__bar"><i data-bar="0.3" class="w-cached"></i></div>
+          <p class="race__num"><span data-clock="0.3">0.3</span> s</p>
+        </div>
+        <div class="race__foot">
+          <p class="race__note">Measured on my team's stack, best case: one long document, no other traffic. The second question reuses what the model already read.</p>
+          <button class="chip" type="button" data-replay hidden>Replay</button>
+        </div>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 2. Selected work -->
+  <section class="work" id="work" aria-labelledby="work-h">
+    <div class="container">
+      <h2 id="work-h" class="section-head">Selected work</h2>
+      <p class="lead work__lead">Four decision records: the problem, the choice, what I rejected, the result.</p>
+      <ol class="cases">
+        <li class="case">
+          <div class="case__visual meter" data-visual aria-hidden="true">
+            <span><i></i></span>
+            <span><i></i></span>
+            <span><i></i></span>
+            <span><i></i></span>
+            <span><i></i></span>
+            <span><i></i></span>
+            <span><i></i></span>
+            <span><i></i></span>
+            <span><i></i></span>
+            <span><i></i></span>
+            <span><i></i></span>
+            <span><i></i></span>
+            <span><i></i></span>
+            <span><i></i></span>
+            <span><i></i></span>
+            <span><i></i></span>
+            <span><i></i></span>
+            <span><i></i></span>
+            <span><i></i></span>
+            <span><i></i></span>
+            <span><i></i></span>
+            <span><i></i></span>
+          </div>
+          <h3>Long-context LLM serving on our own GPUs</h3>
+          <p class="case__subtitle">22 long conversations at once on the GPUs that used to manage 4.</p>
+          <p class="case__fig">4 → <span data-count-to="22">22</span> concurrent sessions</p>
+          <p>The sessions use 128K context. At 20 concurrent sessions, throughput rose 28%. I benchmarked each of the seven setups against its predecessor before replacing it.</p>
+          <p class="case__lost"><b>What I rejected:</b> the first engine held about 3 long sessions per GPU, and a build compiled from source held 4 on the same hardware. Neither was enough for the team.</p>
+        </li>
+        <li class="case">
+          <svg class="case__visual orbit" data-visual viewBox="45 24 150 96" aria-hidden="true">
+            <g transform="translate(0 31.5) scale(1 .55)">
+              <g class="orbit__ring">
+                <ellipse cx="120" cy="70" rx="59" ry="28"/>
+                <g class="orbit__agent"><line x1="179.0" y1="70.0" x2="120" y2="70" pathLength="100"/><circle cx="179.0" cy="70.0" r="3.4"/></g>
+                <g class="orbit__agent"><line x1="167.7" y1="86.5" x2="120" y2="70" pathLength="100"/><circle cx="167.7" cy="86.5" r="3.4"/></g>
+                <g class="orbit__agent"><line x1="138.2" y1="96.6" x2="120" y2="70" pathLength="100"/><circle cx="138.2" cy="96.6" r="3.4"/></g>
+                <g class="orbit__agent"><line x1="101.8" y1="96.6" x2="120" y2="70" pathLength="100"/><circle cx="101.8" cy="96.6" r="3.4"/></g>
+                <g class="orbit__agent"><line x1="72.3" y1="86.5" x2="120" y2="70" pathLength="100"/><circle cx="72.3" cy="86.5" r="3.4"/></g>
+                <g class="orbit__agent"><line x1="61.0" y1="70.0" x2="120" y2="70" pathLength="100"/><circle cx="61.0" cy="70.0" r="3.4"/></g>
+                <g class="orbit__agent"><line x1="72.3" y1="53.5" x2="120" y2="70" pathLength="100"/><circle cx="72.3" cy="53.5" r="3.4"/></g>
+                <g class="orbit__agent"><line x1="101.8" y1="43.4" x2="120" y2="70" pathLength="100"/><circle cx="101.8" cy="43.4" r="3.4"/></g>
+                <g class="orbit__agent"><line x1="138.2" y1="43.4" x2="120" y2="70" pathLength="100"/><circle cx="138.2" cy="43.4" r="3.4"/></g>
+                <g class="orbit__agent"><line x1="167.7" y1="53.5" x2="120" y2="70" pathLength="100"/><circle cx="167.7" cy="53.5" r="3.4"/></g>
+              </g>
+              <g class="orbit__ring">
+                <ellipse cx="120" cy="70" rx="40" ry="17"/>
+                <g class="orbit__agent"><line x1="158.0" y1="75.3" x2="120" y2="70" pathLength="100"/><circle cx="158.0" cy="75.3" r="3.4"/></g>
+                <g class="orbit__agent"><line x1="143.5" y1="83.8" x2="120" y2="70" pathLength="100"/><circle cx="143.5" cy="83.8" r="3.4"/></g>
+                <g class="orbit__agent"><line x1="120.0" y1="87.0" x2="120" y2="70" pathLength="100"/><circle cx="120.0" cy="87.0" r="3.4"/></g>
+                <g class="orbit__agent"><line x1="96.5" y1="83.8" x2="120" y2="70" pathLength="100"/><circle cx="96.5" cy="83.8" r="3.4"/></g>
+                <g class="orbit__agent"><line x1="82.0" y1="75.3" x2="120" y2="70" pathLength="100"/><circle cx="82.0" cy="75.3" r="3.4"/></g>
+                <g class="orbit__agent"><line x1="82.0" y1="64.7" x2="120" y2="70" pathLength="100"/><circle cx="82.0" cy="64.7" r="3.4"/></g>
+                <g class="orbit__agent"><line x1="96.5" y1="56.2" x2="120" y2="70" pathLength="100"/><circle cx="96.5" cy="56.2" r="3.4"/></g>
+                <g class="orbit__agent"><line x1="120.0" y1="53.0" x2="120" y2="70" pathLength="100"/><circle cx="120.0" cy="53.0" r="3.4"/></g>
+                <g class="orbit__agent"><line x1="143.5" y1="56.2" x2="120" y2="70" pathLength="100"/><circle cx="143.5" cy="56.2" r="3.4"/></g>
+                <g class="orbit__agent"><line x1="158.0" y1="64.7" x2="120" y2="70" pathLength="100"/><circle cx="158.0" cy="64.7" r="3.4"/></g>
+              </g>
+            </g>
+            <circle class="orbit__gateway" cx="120" cy="70" r="5"/>
+            <text x="120" y="113" text-anchor="middle">Gateway</text>
+          </svg>
+          <h3>One gateway for people and agents</h3>
+          <p class="case__subtitle">One door between the company and every model, with a key for every team and agent.</p>
+          <p class="case__fig">~<span data-count-to="20">20</span> agents</p>
+          <p>One OpenAI-compatible endpoint, about 20 agents at once in daily use. Only the gateway has model access, and the previous version stays staged for rollback.</p>
+          <p class="case__lost"><b>What I rejected:</b> routing personal Claude and ChatGPT logins through the gateway, because that breaks the providers' terms. Frontier use stays on individual subscriptions.</p>
+        </li>
+        <li class="case">
+          <div class="case__visual filmstrip" data-visual aria-hidden="true">
+            <svg width="0" height="0" class="filmstrip__symbols"><symbol id="film-check" viewBox="0 0 18 18">
+              <path d="M4 9l3 3 7-7"/>
+              <path d="M2 2h.1m6.9 0h.1m6.9 0h.1M2 9h.1m6.9 0h.1m6.9 0h.1M2 16h.1m6.9 0h.1m6.9 0h.1"/>
+            </symbol></svg>
+            <div class="filmstrip__frames">
+              <span><svg viewBox="0 0 18 18"><use href="#film-check"/></svg></span>
+              <span><svg viewBox="0 0 18 18"><use href="#film-check"/></svg></span>
+              <span><svg viewBox="0 0 18 18"><use href="#film-check"/></svg></span>
+              <span><svg viewBox="0 0 18 18"><use href="#film-check"/></svg></span>
+              <span><svg viewBox="0 0 18 18"><use href="#film-check"/></svg></span>
+              <span><svg viewBox="0 0 18 18"><use href="#film-check"/></svg></span>
+              <span><svg viewBox="0 0 18 18"><use href="#film-check"/></svg></span>
+              <span><svg viewBox="0 0 18 18"><use href="#film-check"/></svg></span>
+              <span><svg viewBox="0 0 18 18"><use href="#film-check"/></svg></span>
+              <span><svg viewBox="0 0 18 18"><use href="#film-check"/></svg></span>
+              <span><svg viewBox="0 0 18 18"><use href="#film-check"/></svg></span>
+              <span><svg viewBox="0 0 18 18"><use href="#film-check"/></svg></span>
+              <span><svg viewBox="0 0 18 18"><use href="#film-check"/></svg></span>
+              <span><svg viewBox="0 0 18 18"><use href="#film-check"/></svg></span>
+              <span><svg viewBox="0 0 18 18"><use href="#film-check"/></svg></span>
+              <span><svg viewBox="0 0 18 18"><use href="#film-check"/></svg></span>
+              <span><svg viewBox="0 0 18 18"><use href="#film-check"/></svg></span>
+              <span class="filmstrip__review"><svg viewBox="0 0 18 18"><path d="M2 9c4-6 10-6 14 0-4 6-10 6-14 0Z"/><circle cx="9" cy="9" r="2"/></svg></span>
+            </div>
+          </div>
+          <h3>Agent pipelines with a human in the loop</h3>
+          <p class="case__subtitle">17 AI-produced video episodes, each machine-checked and human-approved before release.</p>
+          <p class="case__fig"><span data-count-to="17">17</span> episodes</p>
+          <p>The news-video pipeline finished them in about five weeks. Each one passed a 9-point automated check first. A content pipeline for a 300+ person US healthcare group drafts 20 posts and 6 reels a month, and nothing goes out without approval.</p>
+          <p class="case__lost"><b>What I rejected:</b> publishing without a person in the loop. Every episode still gets a human review, even when all 9 checks pass.</p>
+        </li>
+        <li class="case">
+          <div class="case__visual globe" data-visual aria-hidden="true">
+            <svg viewBox="54 12 132 120">
+            <g class="globe__grid">
+              <circle cx="95.3" cy="24" r="1.5"/><circle cx="96.1" cy="24" r="1.5"/><circle cx="98.6" cy="24" r="1.5"/><circle cx="102.5" cy="24" r="1.5"/><circle cx="107.6" cy="24" r="1.5"/><circle cx="113.6" cy="24" r="1.5"/><circle cx="120.0" cy="24" r="1.5"/><circle cx="126.4" cy="24" r="1.5"/><circle cx="132.4" cy="24" r="1.5"/><circle cx="137.5" cy="24" r="1.5"/><circle cx="141.4" cy="24" r="1.5"/><circle cx="143.9" cy="24" r="1.5"/><circle cx="144.7" cy="24" r="1.5"/>
+              <circle cx="79.8" cy="36" r="1.5"/><circle cx="81.1" cy="36" r="1.5"/><circle cx="85.1" cy="36" r="1.5"/><circle cx="91.5" cy="36" r="1.5"/><circle cx="99.9" cy="36" r="1.5"/><circle cx="109.6" cy="36" r="1.5"/><circle cx="120.0" cy="36" r="1.5"/><circle cx="130.4" cy="36" r="1.5"/><circle cx="140.1" cy="36" r="1.5"/><circle cx="148.5" cy="36" r="1.5"/><circle cx="154.9" cy="36" r="1.5"/><circle cx="158.9" cy="36" r="1.5"/><circle cx="160.2" cy="36" r="1.5"/>
+              <circle cx="71.6" cy="48" r="1.5"/><circle cx="73.3" cy="48" r="1.5"/><circle cx="78.1" cy="48" r="1.5"/><circle cx="85.8" cy="48" r="1.5"/><circle cx="95.8" cy="48" r="1.5"/><circle cx="107.5" cy="48" r="1.5"/><circle cx="120.0" cy="48" r="1.5"/><circle cx="132.5" cy="48" r="1.5"/><circle cx="144.2" cy="48" r="1.5"/><circle cx="154.2" cy="48" r="1.5"/><circle cx="161.9" cy="48" r="1.5"/><circle cx="166.7" cy="48" r="1.5"/><circle cx="168.4" cy="48" r="1.5"/>
+              <circle cx="67.4" cy="60" r="1.5"/><circle cx="69.1" cy="60" r="1.5"/><circle cx="74.4" cy="60" r="1.5"/><circle cx="82.8" cy="60" r="1.5"/><circle cx="93.7" cy="60" r="1.5"/><circle cx="106.4" cy="60" r="1.5"/><circle cx="120.0" cy="60" r="1.5"/><circle cx="133.6" cy="60" r="1.5"/><circle cx="146.3" cy="60" r="1.5"/><circle cx="157.2" cy="60" r="1.5"/><circle cx="165.6" cy="60" r="1.5"/><circle cx="170.9" cy="60" r="1.5"/><circle cx="172.6" cy="60" r="1.5"/>
+              <circle cx="66.0" cy="72" r="1.5"/><circle cx="67.8" cy="72" r="1.5"/><circle cx="73.2" cy="72" r="1.5"/><circle cx="81.8" cy="72" r="1.5"/><circle cx="93.0" cy="72" r="1.5"/><circle cx="106.0" cy="72" r="1.5"/><circle cx="120.0" cy="72" r="1.5"/><circle cx="134.0" cy="72" r="1.5"/><circle cx="147.0" cy="72" r="1.5"/><circle cx="158.2" cy="72" r="1.5"/><circle cx="166.8" cy="72" r="1.5"/><circle cx="172.2" cy="72" r="1.5"/><circle cx="174.0" cy="72" r="1.5"/>
+              <circle cx="67.4" cy="84" r="1.5"/><circle cx="69.1" cy="84" r="1.5"/><circle cx="74.4" cy="84" r="1.5"/><circle cx="82.8" cy="84" r="1.5"/><circle cx="93.7" cy="84" r="1.5"/><circle cx="106.4" cy="84" r="1.5"/><circle cx="120.0" cy="84" r="1.5"/><circle cx="133.6" cy="84" r="1.5"/><circle cx="146.3" cy="84" r="1.5"/><circle cx="157.2" cy="84" r="1.5"/><circle cx="165.6" cy="84" r="1.5"/><circle cx="170.9" cy="84" r="1.5"/><circle cx="172.6" cy="84" r="1.5"/>
+              <circle cx="71.6" cy="96" r="1.5"/><circle cx="73.3" cy="96" r="1.5"/><circle cx="78.1" cy="96" r="1.5"/><circle cx="85.8" cy="96" r="1.5"/><circle cx="95.8" cy="96" r="1.5"/><circle cx="107.5" cy="96" r="1.5"/><circle cx="120.0" cy="96" r="1.5"/><circle cx="132.5" cy="96" r="1.5"/><circle cx="144.2" cy="96" r="1.5"/><circle cx="154.2" cy="96" r="1.5"/><circle cx="161.9" cy="96" r="1.5"/><circle cx="166.7" cy="96" r="1.5"/><circle cx="168.4" cy="96" r="1.5"/>
+              <circle cx="79.8" cy="108" r="1.5"/><circle cx="81.1" cy="108" r="1.5"/><circle cx="85.1" cy="108" r="1.5"/><circle cx="91.5" cy="108" r="1.5"/><circle cx="99.9" cy="108" r="1.5"/><circle cx="109.6" cy="108" r="1.5"/><circle cx="120.0" cy="108" r="1.5"/><circle cx="130.4" cy="108" r="1.5"/><circle cx="140.1" cy="108" r="1.5"/><circle cx="148.5" cy="108" r="1.5"/><circle cx="154.9" cy="108" r="1.5"/><circle cx="158.9" cy="108" r="1.5"/><circle cx="160.2" cy="108" r="1.5"/>
+              <circle cx="95.3" cy="120" r="1.5"/><circle cx="96.1" cy="120" r="1.5"/><circle cx="98.6" cy="120" r="1.5"/><circle cx="102.5" cy="120" r="1.5"/><circle cx="107.6" cy="120" r="1.5"/><circle cx="113.6" cy="120" r="1.5"/><circle cx="120.0" cy="120" r="1.5"/><circle cx="126.4" cy="120" r="1.5"/><circle cx="132.4" cy="120" r="1.5"/><circle cx="137.5" cy="120" r="1.5"/><circle cx="141.4" cy="120" r="1.5"/><circle cx="143.9" cy="120" r="1.5"/><circle cx="144.7" cy="120" r="1.5"/>
+            </g>
+            <g class="globe__services">
+              <circle cx="90.4" cy="51.0" r="1.55"/>
+              <circle cx="83.5" cy="54.2" r="1.55"/>
+              <circle cx="87.5" cy="45.1" r="1.55"/>
+              <circle cx="91.1" cy="56.4" r="1.55"/>
+              <circle cx="79.5" cy="49.7" r="1.55"/>
+              <circle cx="94.0" cy="46.5" r="1.55"/>
+              <circle cx="84.7" cy="59.7" r="1.55"/>
+              <circle cx="82.6" cy="42.5" r="1.55"/>
+              <circle cx="96.6" cy="54.5" r="1.55"/>
+              <circle cx="77.1" cy="55.1" r="1.55"/>
+              <circle cx="91.8" cy="40.8" r="1.55"/>
+              <circle cx="90.5" cy="62.2" r="1.55"/>
+              <circle cx="76.4" cy="44.9" r="1.55"/>
+              <circle cx="99.4" cy="48.3" r="1.55"/>
+              <circle cx="79.4" cy="61.8" r="1.55"/>
+              <circle cx="85.3" cy="37.5" r="1.55"/>
+              <circle cx="97.7" cy="60.0" r="1.55"/>
+              <circle cx="72.6" cy="51.6" r="1.55"/>
+              <circle cx="97.5" cy="40.5" r="1.55"/>
+              <circle cx="86.3" cy="66.2" r="1.55"/>
+              <circle cx="153.4" cy="63.0" r="1.55"/>
+              <circle cx="146.5" cy="66.2" r="1.55"/>
+              <circle cx="150.5" cy="57.1" r="1.55"/>
+              <circle cx="154.1" cy="68.4" r="1.55"/>
+              <circle cx="142.5" cy="61.7" r="1.55"/>
+              <circle cx="157.0" cy="58.5" r="1.55"/>
+              <circle cx="147.7" cy="71.7" r="1.55"/>
+              <circle cx="145.6" cy="54.5" r="1.55"/>
+              <circle cx="159.6" cy="66.5" r="1.55"/>
+              <circle cx="140.1" cy="67.1" r="1.55"/>
+              <circle cx="154.8" cy="52.8" r="1.55"/>
+              <circle cx="153.5" cy="74.2" r="1.55"/>
+              <circle cx="139.4" cy="56.9" r="1.55"/>
+              <circle cx="162.4" cy="60.3" r="1.55"/>
+              <circle cx="142.4" cy="73.8" r="1.55"/>
+              <circle cx="148.3" cy="49.5" r="1.55"/>
+              <circle cx="160.7" cy="72.0" r="1.55"/>
+              <circle cx="135.6" cy="63.6" r="1.55"/>
+              <circle cx="160.5" cy="52.5" r="1.55"/>
+              <circle cx="149.3" cy="78.2" r="1.55"/>
+            </g>
+            <path class="globe__arc" pathLength="100" d="M87 51Q121 21 150 63"/>
+            <circle class="globe__endpoint" cx="87" cy="51" r="3.8"/><circle class="globe__endpoint" cx="150" cy="63" r="3.8"/>
+          </svg>
+          </div>
+          <h3>Private access across two countries</h3>
+          <p class="case__subtitle">Encrypted private links across India and the US, with about 20 self-hosted services.</p>
+          <p class="case__fig">~<span data-count-to="20">20</span> services</p>
+          <p>Cloudflare Zero Trust access rules guard the internal tools, and every service has a spec and a runbook.</p>
+          <p class="case__lost"><b>What I rejected:</b> opening services to the public internet. Everything sits behind private links and per-service access rules.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 3. What I do -->
+  <section class="story" id="what" aria-labelledby="what-h">
+    <div class="container">
+      <h2 id="what-h" class="story__h section-head">What I do</h2>
+      <div class="story__grid">
+        <div class="story__stage">
+          <div class="frame frame--1 is-on">
+            <svg class="diagram" viewBox="7 44 546 342" role="img" aria-label="Unmanaged requests">
+              <g class="diagram__wire"><path d="M115 110 C205 15 320 210 425 80"/><path class="traffic traffic--0" pathLength="100" d="M115 110 C205 15 320 210 425 80"/></g>
+              <g class="diagram__wire"><path d="M115 110 C205 15 335 235 425 170"/><path class="traffic traffic--1" pathLength="100" d="M115 110 C205 15 335 235 425 170"/></g>
+              <g class="diagram__wire"><path d="M115 110 C205 15 350 260 425 260"/><path class="traffic traffic--2" pathLength="100" d="M115 110 C205 15 350 260 425 260"/></g>
+              <g class="diagram__wire"><path d="M115 110 C205 15 365 285 425 350"/><path class="traffic traffic--0" pathLength="100" d="M115 110 C205 15 365 285 425 350"/></g>
+              <g class="diagram__wire"><path d="M115 210 C235 210 320 210 425 80"/><path class="traffic traffic--1" pathLength="100" d="M115 210 C235 210 320 210 425 80"/></g>
+              <g class="diagram__wire"><path d="M115 210 C235 210 335 235 425 170"/><path class="traffic traffic--2" pathLength="100" d="M115 210 C235 210 335 235 425 170"/></g>
+              <g class="diagram__wire"><path d="M115 210 C235 210 350 260 425 260"/><path class="traffic traffic--0" pathLength="100" d="M115 210 C235 210 350 260 425 260"/></g>
+              <g class="diagram__wire"><path d="M115 210 C235 210 365 285 425 350"/><path class="traffic traffic--1" pathLength="100" d="M115 210 C235 210 365 285 425 350"/></g>
+              <g class="diagram__wire"><path d="M115 310 C265 405 320 210 425 80"/><path class="traffic traffic--2" pathLength="100" d="M115 310 C265 405 320 210 425 80"/></g>
+              <g class="diagram__wire"><path d="M115 310 C265 405 335 235 425 170"/><path class="traffic traffic--0" pathLength="100" d="M115 310 C265 405 335 235 425 170"/></g>
+              <g class="diagram__wire"><path d="M115 310 C265 405 350 260 425 260"/><path class="traffic traffic--1" pathLength="100" d="M115 310 C265 405 350 260 425 260"/></g>
+              <g class="diagram__wire"><path d="M115 310 C265 405 365 285 425 350"/><path class="traffic traffic--2" pathLength="100" d="M115 310 C265 405 365 285 425 350"/></g>
+              <g class="diagram__node"><rect x="15" y="89" width="100" height="42" rx="8"/><text x="65" y="116" text-anchor="middle">people</text></g>
+              <g class="diagram__node"><rect x="15" y="189" width="100" height="42" rx="8"/><text x="65" y="216" text-anchor="middle">apps</text></g>
+              <g class="diagram__node"><rect x="15" y="289" width="100" height="42" rx="8"/><text x="65" y="316" text-anchor="middle">agents</text></g>
+              <g class="diagram__node diagram__model"><rect x="425" y="59" width="115" height="42" rx="8"/><text x="482.5" y="86" text-anchor="middle">model A</text></g>
+              <g class="diagram__node diagram__model"><rect x="425" y="149" width="115" height="42" rx="8"/><text x="482.5" y="176" text-anchor="middle">model B</text></g>
+              <g class="diagram__node diagram__model"><rect x="425" y="239" width="115" height="42" rx="8"/><text x="482.5" y="266" text-anchor="middle">model C</text></g>
+              <g class="diagram__node diagram__model"><rect x="425" y="329" width="115" height="42" rx="8"/><text x="482.5" y="356" text-anchor="middle">model D</text></g>
+              <g class="diagram__question" transform="translate(144 126)"><rect width="196" height="32" rx="8"/><path class="diagram__warning" d="M16 8l8 15H8Zm0 5v4m0 2v1"/><text x="33" y="22">Who spends what?</text></g>
+              <g class="diagram__question" transform="translate(177 204)"><rect width="230" height="32" rx="8"/><path class="diagram__warning" d="M16 8l8 15H8Zm0 5v4m0 2v1"/><text x="33" y="22">Which model answered?</text></g>
+              <g class="diagram__question" transform="translate(141 282)"><rect width="234" height="32" rx="8"/><path class="diagram__warning" d="M16 8l8 15H8Zm0 5v4m0 2v1"/><text x="33" y="22">Was the output checked?</text></g>
+            </svg>
+          </div>
+          <div class="frame frame--2">
+            <svg class="diagram" viewBox="7 80 546 260" role="img" aria-label="One gateway for all requests">
+              <g class="diagram__wire"><path d="M115 110 C163 110 167 176 214 176"/><path class="traffic traffic--0" pathLength="100" d="M115 110 C163 110 167 176 214 176"/></g>
+              <g class="diagram__wire"><path d="M115 210 C163 210 167 210 214 210"/><path class="traffic traffic--1" pathLength="100" d="M115 210 C163 210 167 210 214 210"/></g>
+              <g class="diagram__wire"><path d="M115 310 C163 310 167 244 214 244"/><path class="traffic traffic--2" pathLength="100" d="M115 310 C163 310 167 244 214 244"/></g>
+              <g class="diagram__wire"><path d="M346 176 C370 176 375 110 400 110"/><path class="traffic traffic--0" pathLength="100" d="M346 176 C370 176 375 110 400 110"/></g>
+              <g class="diagram__wire"><path d="M346 210 C370 210 375 210 400 210"/><path class="traffic traffic--1" pathLength="100" d="M346 210 C370 210 375 210 400 210"/></g>
+              <g class="diagram__wire"><path d="M346 244 C378 244 375 310 400 310"/><path class="traffic traffic--2" pathLength="100" d="M346 244 C378 244 375 310 400 310"/></g>
+              <g class="diagram__node"><rect x="15" y="89" width="100" height="42" rx="8"/><text x="65" y="116" text-anchor="middle">people</text></g>
+              <g class="diagram__node"><rect x="15" y="189" width="100" height="42" rx="8"/><text x="65" y="216" text-anchor="middle">apps</text></g>
+              <g class="diagram__node"><rect x="15" y="289" width="100" height="42" rx="8"/><text x="65" y="316" text-anchor="middle">agents</text></g>
+              <g class="diagram__node diagram__gateway">
+                <rect x="214" y="145" width="132" height="130" rx="12"/>
+                <text x="280" y="174" text-anchor="middle">one gateway</text>
+                <text class="diagram__sub" x="280" y="204" text-anchor="middle"><tspan x="280">keys</tspan><tspan x="280" dy="22">limits</tspan><tspan x="280" dy="22">logs</tspan></text>
+              </g>
+              <g class="diagram__node"><rect x="400" y="89" width="145" height="42" rx="8"/><text x="472.5" y="116" text-anchor="middle">frontier APIs</text></g>
+              <g class="diagram__node"><rect x="400" y="183" width="145" height="54" rx="8"/><text x="472.5" y="205" text-anchor="middle"><tspan x="472.5">hosted open</tspan><tspan x="472.5" dy="19">models</tspan></text></g>
+              <g class="diagram__node"><rect x="400" y="289" width="145" height="42" rx="8"/><text x="472.5" y="316" text-anchor="middle">your own GPUs</text></g>
+            </svg>
+          </div>
+          <div class="frame frame--3">
+            <svg class="diagram" viewBox="7 80 546 260" role="img" aria-label="Self-hosted serving through the gateway">
+              <g class="diagram__wire"><path d="M115 110 C163 110 167 176 214 176"/><path class="traffic traffic--0" pathLength="100" d="M115 110 C163 110 167 176 214 176"/></g>
+              <g class="diagram__wire"><path d="M115 210 C163 210 167 210 214 210"/><path class="traffic traffic--1" pathLength="100" d="M115 210 C163 210 167 210 214 210"/></g>
+              <g class="diagram__wire"><path d="M115 310 C163 310 167 244 214 244"/><path class="traffic traffic--2" pathLength="100" d="M115 310 C163 310 167 244 214 244"/></g>
+              <g class="diagram__wire diagram__dim"><path d="M346 176 C370 176 375 110 400 110"/><path class="traffic traffic--0" pathLength="100" d="M346 176 C370 176 375 110 400 110"/></g>
+              <g class="diagram__wire diagram__dim"><path d="M346 210 C370 210 375 210 400 210"/><path class="traffic traffic--1" pathLength="100" d="M346 210 C370 210 375 210 400 210"/></g>
+              <g class="diagram__wire diagram__live"><path d="M346 244 C378 244 375 310 400 310"/><path class="traffic traffic--2" pathLength="100" d="M346 244 C378 244 375 310 400 310"/></g>
+              <g class="diagram__node"><rect x="15" y="89" width="100" height="42" rx="8"/><text x="65" y="116" text-anchor="middle">people</text></g>
+              <g class="diagram__node"><rect x="15" y="189" width="100" height="42" rx="8"/><text x="65" y="216" text-anchor="middle">apps</text></g>
+              <g class="diagram__node"><rect x="15" y="289" width="100" height="42" rx="8"/><text x="65" y="316" text-anchor="middle">agents</text></g>
+              <g class="diagram__node diagram__gateway">
+                <rect x="214" y="145" width="132" height="130" rx="12"/>
+                <text x="280" y="174" text-anchor="middle">one gateway</text>
+                <text class="diagram__sub" x="280" y="204" text-anchor="middle"><tspan x="280">keys</tspan><tspan x="280" dy="22">limits</tspan><tspan x="280" dy="22">logs</tspan></text>
+              </g>
+              <g class="diagram__node diagram__dim"><rect x="400" y="89" width="145" height="42" rx="8"/><text x="472.5" y="116" text-anchor="middle">frontier APIs</text></g>
+              <g class="diagram__node diagram__dim"><rect x="400" y="183" width="145" height="54" rx="8"/><text x="472.5" y="205" text-anchor="middle"><tspan x="472.5">hosted open</tspan><tspan x="472.5" dy="19">models</tspan></text></g>
+              <g class="diagram__node diagram__live"><rect x="400" y="289" width="145" height="42" rx="8"/><text x="472.5" y="316" text-anchor="middle">your own GPUs</text></g>
+              <g class="diagram__badge"><rect x="290" y="286" width="65" height="29" rx="8"/><text x="322.5" y="306" text-anchor="middle">4 → 22</text></g>
+            </svg>
+            <div class="mini"><p class="mini__row"><span>Without caching</span><i class="w-full"></i><b>8.7 s</b></p><p class="mini__row mini__row--win"><span>With caching</span><i class="w-cached"></i><b>0.3 s</b></p></div>
+            <p class="frame__unit">Concurrent long sessions on the same GPUs, measured.</p>
+            <p class="frame__cap">8 to 10 billion tokens a month. About $16,600 to $36,000 at frontier list prices (estimated).</p>
+          </div>
+        </div>
+
+        <ol class="steps">
+          <li class="step is-on">
+            <h3>Every team ends up using AI. Few can see what it costs or what it does.</h3>
+            <p>Usage spreads across accounts, apps and agents. Nobody can say which team spends what, which model answered, or whether an agent's output was checked.</p>
+          </li>
+          <li class="step">
+            <h3>I put one door in front of every model.</h3>
+            <p>Everyone and every agent goes through one gateway, with a key for each, so access, usage and limits live in one place. Paid frontier tools stay where they're worth it, used within their terms.</p>
+          </li>
+          <li class="step">
+            <h3>I move work in-house only when it pays, then make it fast.</h3>
+            <p>High-volume, repetitive work can run on open models on your own hardware. I measure first. On my team's stack that meant room for 22 long conversations at once, and a repeat question over a long document answered in 0.3 s instead of 8.7 s.</p>
+          </li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. For engineers -->
+  <section class="deep" id="deep" aria-labelledby="deep-h">
+    <div class="container deep__in">
+      <div class="deep__head">
+        <h2 id="deep-h" class="section-head">For engineers</h2>
+        <p class="lead">For engineers. The same ideas, running in your browser. Start with one switch: turn on prefix caching and watch the time to first token.</p>
+      </div>
+      <figure class="console" aria-labelledby="con-cap">
+        <div class="console__top">
+          <p class="console__title">Inference console <span>simulation</span></p>
+          <div class="console__ctl">
+            <button id="s-speed" class="chip" type="button" aria-pressed="false">Speed 1x</button>
+            <button id="s-reset" class="chip" type="button">Reset</button>
+            <button id="s-run" class="chip" type="button" hidden>Step 10 s</button>
+          </div>
+        </div>
+        <fieldset class="switches">
+          <legend class="visually-hidden">Serving techniques</legend>
+          <label class="sw sw--lead"><input id="s-prefix" type="checkbox"><span>Prefix caching</span></label>
+          <label class="sw"><input id="s-cont" type="checkbox" checked><span>Continuous batching</span></label>
+          <label class="sw"><input id="s-spec" type="checkbox"><span>Speculative decoding</span></label>
+          <label class="sw"><input id="s-long" type="checkbox" checked><span>Long context</span></label>
+          <label class="rate"><span>Traffic</span><input id="s-rate" type="range" min="0.5" max="8" step="0.25" value="3"><output id="s-rate-out" aria-live="polite" class="readout"></output></label>
+        </fieldset>
+        <div class="chart">
+          <canvas id="con-chart" role="img" aria-label="Each recent request as a lane: waiting, prefill and decode, over the last 40 simulated seconds"></canvas>
+          <p class="chart__key readout"><span class="k k--wait"></span>waiting <span class="k k--pf"></span>prefill <span class="k k--dec"></span>decode <span class="chart__axis">one lane per request, last 40 s</span></p>
+        </div>
+        <div class="kv" aria-hidden="true"><div id="con-kv" class="kv__cells"></div><p class="readout kv__label">KV cache: blue for the shared prefix, alternating light and dark green for request blocks, dark grey for free space.</p></div>
+        <dl class="reads">
+          <div><dt>TTFT p50 / p95</dt><dd id="r-ttft" class="readout">…</dd></div>
+          <div><dt>Output tok/s</dt><dd id="r-tps" class="readout">…</dd></div>
+          <div><dt>KV cache</dt><dd id="r-kv" class="readout">…</dd></div>
+          <div><dt>Queue</dt><dd id="r-queue" class="readout">…</dd></div>
+          <div><dt>Preemptions</dt><dd id="r-pre" class="readout">…</dd></div>
+          <div><dt>Same traffic on frontier APIs</dt><dd id="r-usd" class="readout">…</dd></div>
+        </dl>
+        <figcaption id="con-cap">A toy serving engine calibrated to my measured figures: 372 tok/s for one request, about 1,450 at 20 concurrent, a 107K-token prompt in 8.7 s, room for 22 full 128K sessions. It is not my production stack.</figcaption>
+        <noscript><p class="readout">The console needs JavaScript. The figures it is built on are in the caption above.</p></noscript>
+      </figure>
+      <section class="console planner" aria-labelledby="planner-h">
+        <h3 id="planner-h">Should you self-host?</h3>
+        <p>Your workload in, three monthly costs out. A rough model, not a quote.</p>
+        <form>
+          <fieldset class="planner__inputs" id="planner-inputs" disabled>
+            <legend class="visually-hidden">Workload and hardware</legend>
+            <label>Tokens per month
+              <select name="tokens">
+                <option value="100000000">100 million</option>
+                <option value="1000000000" selected>1 billion</option>
+                <option value="5000000000">5 billion</option>
+                <option value="9000000000">9 billion (my team's volume)</option>
+                <option value="20000000000">20 billion</option>
+              </select>
+            </label>
+            <label>Input share (%)
+              <input name="input" type="number" min="0" max="100" step="1" value="80" required>
+            </label>
+            <label>Share of input that repeats (%)
+              <input name="cache" type="number" min="0" max="100" step="1" value="50" required>
+            </label>
+            <label>Context length
+              <select name="context">
+                <option value="8192">8K</option>
+                <option value="32768" selected>32K</option>
+                <option value="131072">128K</option>
+              </select>
+            </label>
+            <label>Concurrent long sessions to hold
+              <input name="sessions" type="number" min="0" step="1" value="10" required>
+            </label>
+            <label>Model <select name="model"></select></label>
+            <label>GPU <select name="gpu"></select></label>
+            <label>Engineer cost per month (USD)
+              <input name="engineer" type="number" min="0" step="500" value="8000" required>
+            </label>
+            <label>Quantisation
+              <select name="quantisation">
+                <option value="0.5" selected>4-bit (0.5 bytes per parameter)</option>
+                <option value="1">8-bit (1 byte per parameter)</option>
+                <option value="2">BF16 (2 bytes per parameter)</option>
+              </select>
+            </label>
+          </fieldset>
+        </form>
+        <div class="planner__results" aria-live="polite">
+          <p class="readout">Modelled sizing and cost estimates</p>
+          <dl class="reads">
+            <div><dt>GPUs needed</dt><dd id="plan-count" class="readout">…</dd></div>
+            <div><dt>Sizing limit</dt><dd id="plan-limit" class="readout">…</dd></div>
+            <div><dt>API per month</dt><dd id="plan-api" class="readout">…</dd></div>
+            <div><dt>Upfront to buy</dt><dd id="plan-upfront" class="readout">…</dd></div>
+            <div><dt>Rent per month</dt><dd id="plan-rent" class="readout">…</dd></div>
+            <div><dt>Own per month</dt><dd id="plan-own" class="readout">…</dd></div>
+            <div><dt>Payback</dt><dd id="plan-payback" class="readout">…</dd></div>
+          </dl>
+          <dl class="cost-chart">
+            <div class="cost-chart__row is-cheapest" data-cost="api">
+              <dt>API per month</dt><dd class="readout"><span class="cost-chart__value">$2,840</span><span class="cost-chart__tag">cheapest</span></dd>
+              <div class="cost-chart__track" aria-hidden="true"><svg width="100%" height="100%"><rect width="63.3250%" height="100%"/></svg></div>
+            </div>
+            <div class="cost-chart__row" data-cost="rent">
+              <dt>Rent per month</dt><dd class="readout"><span class="cost-chart__value">$4,485</span><span class="cost-chart__tag">cheapest</span></dd>
+              <div class="cost-chart__track" aria-hidden="true"><svg width="100%" height="100%"><rect width="100.0000%" height="100%"/></svg></div>
+            </div>
+            <div class="cost-chart__row" data-cost="own">
+              <dt>Own per month</dt><dd class="readout"><span class="cost-chart__value">$3,822</span><span class="cost-chart__tag">cheapest</span></dd>
+              <div class="cost-chart__track" aria-hidden="true"><svg width="100%" height="100%"><rect width="85.2254%" height="100%"/></svg></div>
+            </div>
+          </dl>
+          <p class="planner__verdict"><span class="verdict-dot" aria-hidden="true"></span><span id="plan-verdict">Stay on the API. At this volume, GPUs cost more than the tokens.</span></p>
+        </div>
+        <p>Included: the server, networking and power gear for each card, and one engineer for every 5 GPUs, whether you rent or own. Not included: prompt processing time, so long-prompt workloads need more GPUs than shown.</p>
+        <div class="console__ctl">
+          <button class="chip" id="plan-copy" type="button" disabled>Copy summary</button>
+          <span class="readout" id="plan-status" role="status" aria-live="polite"></span>
+        </div>
+        <p class="readout">Prices checked 2026-12-12. Rentals: RunPod on-demand and the Vast.ai median, averaged. Purchases: the lowest new street price for workstation and consumer cards, and a per-GPU share of a full 8-GPU server for datacentre cards (Supermicro, GYGO, Deal.ai, rtx.live). API: Anthropic and OpenAI list prices, without cache-write charges. GPU specs: NVIDIA. Model sources: Meta, Qwen and Unsloth on Hugging Face, retrieved 2026-12-12. Server and networking per workstation or consumer card ($2,500) is my estimate from a real five-GPU build with networking that came in under $20,000. The engineer cost is yours to set.</p>
+        <noscript><p class="readout">The planner needs JavaScript to estimate monthly costs.</p></noscript>
+      </section>
+      <section class="console" aria-labelledby="trace-h">
+        <h3 id="trace-h">One request, profiled</h3>
+        <div>
+          <button class="chip" type="button" id="trace-toggle" aria-controls="trace-cached" aria-expanded="false" hidden>Show cached</button>
+        </div>
+        <figure class="trace" data-visual>
+          <div class="trace__plot">
+            <div class="trace__cursor" aria-hidden="true"><span class="trace__now readout">now</span></div>
+            <div class="trace__axis readout" aria-label="Elapsed time in seconds"><span>0 s</span><span>5 s</span><span>10 s</span></div>
+            <div class="trace__row" id="trace-cold">
+              <p><strong>Cold</strong></p>
+              <div class="trace__track" aria-hidden="true"><span class="trace__gateway"></span><div class="trace__segments"><span class="trace__prefill"></span><span class="trace__decode"></span></div></div>
+              <p class="readout"><span><i class="k k--wait" aria-hidden="true"></i> Gateway: small, not measured separately</span> <span><i class="k k--pf" aria-hidden="true"></i> Prefill: 8.7 s measured</span> <span><i class="k k--dec" aria-hidden="true"></i> Decode: about 1.1 s, estimated for 400 tokens at 372 tok/s measured</span></p>
+            </div>
+            <div class="trace__row trace__row--cached" id="trace-cached">
+              <p><strong>Cached</strong></p>
+              <div class="trace__track" aria-hidden="true"><span class="trace__gateway"></span><div class="trace__segments"><span class="trace__prefill"></span><span class="trace__decode"></span></div></div>
+              <p class="readout"><span><i class="k k--wait" aria-hidden="true"></i> Gateway: small, not measured separately</span> <span><i class="k k--pf" aria-hidden="true"></i> Prefill: 0.3 s measured</span> <span><i class="k k--dec" aria-hidden="true"></i> Decode: about 1.1 s, estimated from the same measured rate</span></p>
+            </div>
+          </div>
+          <figcaption>A 107K-token document asked about twice, on my team's stack. Best case: one long document, no other traffic. The gateway's own time was too small to separate from noise.</figcaption>
+        </figure>
+      </section>
+    </div>
+  </section>
+
+  <!-- 5. How I measure -->
+  <section class="measure" aria-labelledby="measure-h">
+    <div class="container measure__grid">
+      <h2 id="measure-h" class="section-head">How I measure</h2>
+      <ul class="rules">
+        <li>I record time to first token and tokens per second at p50 and p95, at a stated concurrency.</li>
+        <li>I test long prompts, cache reuse and output quality before any change ships.</li>
+        <li>Every number on this page says whether it was measured or estimated.</li>
+        <li>I read the docs and the issue tracker first, try it in isolation, and roll it out once the numbers hold.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 6. Path -->
+  <section class="path" aria-labelledby="path-h">
+    <div class="container path__grid">
+      <h2 id="path-h" class="section-head">Path</h2>
+      <ol class="timeline">
+        <li data-visual><span class="live-dot" aria-hidden="true"></span><p class="when">Now, since Oct 2024</p><p class="what">AI Infrastructure Lead, Arijentek Solutions and Isofiniti LLC</p></li>
+        <li><p class="when">2023 to 2024</p><p class="what">Technology Research Analyst, ATVSS</p></li>
+        <li><p class="when">2021 to 2023</p><p class="what">App development and technical support, full time</p></li>
+        <li><p class="when">2021</p><p class="what">B.Tech, Information Technology (Cyber Security), Hindustan Institute of Technology and Science</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 7. Close -->
+  <section class="close" aria-labelledby="close-h">
+    <div class="container close__in">
+      <h2 id="close-h">Hiring for an AI platform?</h2>
+      <p class="lead">Tell me your models, your traffic and what worries you about them. I'll tell you what I'd do first.</p>
+      <a class="btn btn--primary" data-visual href="https://www.linkedin.com/in/daniel-li-james/"><span class="live-dot" aria-hidden="true"></span>Message me on LinkedIn</a>
+    </div>
+  </section>
+</main>
+
+<footer class="foot"><div class="container foot__in"><p>Daniel Li James</p><p><a href="https://github.com/daniellijames">GitHub</a> <a href="https://www.linkedin.com/in/daniel-li-james/">LinkedIn</a></p></div></footer>
+
+<script type="module" src="js/story.js"></script>
+<script type="module" src="js/console.js"></script>
+<script type="module" src="js/planner.js"></script>
+<script type="module" src="js/trace-view.js"></script>
+<script type="module" src="js/visuals.js"></script>
+<script type="module" src="js/ticker.js"></script>
+</body>
+</html>
