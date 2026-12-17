@@ -58,7 +58,7 @@
       </div>
 
       <figure class="race" data-race>
-        <figcaption class="race__head">Same 107K-token document, about a 200-page contract, asked twice.</figcaption>
+        <figcaption class="race__head">Same 107K-token log, about 200 pages of text, asked twice.</figcaption>
         <div class="race__row">
           <p class="race__label">Without prefix caching</p>
           <div class="race__bar"><i data-bar="8.7" class="w-full"></i></div>
@@ -253,6 +253,21 @@
           <p class="case__lost"><b>What I rejected:</b> opening services to the public internet. Everything sits behind private links and per-service access rules.</p>
         </li>
       </ol>
+      <div class="public">
+        <h3 class="public__h">In the open</h3>
+        <ul class="public__list">
+          <li>
+            <a class="public__name" href="https://github.com/daniellijames/mcp-gpu-front-door">Model Front Door</a>
+            <span class="public__what">An MCP server that lets a team's AI agents share image and video GPU boxes. Fixed, reviewed workflows only, job state that survives a restart, per-user tokens stored as hashes, and a golden evaluation suite that blocks a merge below its pass threshold.</span>
+            <span class="public__tag">First pilot: 3 designers, 51 agent calls, 9 renders, 0 failures</span>
+          </li>
+          <li>
+            <a class="public__name" href="https://github.com/daniellijames/content-gate">content-gate</a>
+            <span class="public__what">A deterministic compliance gate for generated copy. JSON rules for banned claims, reading level, length and AI-image disclosure; warn-only by default; standard library only; 84-test offline suite.</span>
+            <span class="public__tag">84 tests, zero dependencies, CI green</span>
+          </li>
+        </ul>
+      </div>
     </div>
   </section>
 
