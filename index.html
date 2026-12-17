@@ -53,12 +53,12 @@
         <figcaption class="fd__cap">
           <p class="fd__line">One door for every AI request: a key, a check, and the right model.</p>
           <p class="fd__nums"><span class="fd__num"><b>8.7 s</b> First ask</span> <span class="fd__num fd__num--win"><b>0.3 s</b> Same question again</span></p>
-          <p class="fd__cond">One 107K-token log, about 200 pages, asked twice. Best case: one long prefix, no other traffic.</p>
+          <p class="fd__cond">Best case, one long prefix and no other traffic. One 107K-token log, about 200 pages, asked twice.</p>
           <dl class="fd__legend">
             <div><dt>Key</dt><dd>one per person and per agent.</dd></div>
             <div><dt>Selector</dt><dd>the dial on top: picks the model for the job.</dd></div>
             <div><dt>Gate</dt><dd>the arch in the middle: checks work before it ships.</dd></div>
-            <div><dt>Cache tray</dt><dd>on the bench: repeats reuse what the model read.</dd></div>
+            <div><dt>Cache tray</dt><dd>on the bench: what the model already read is reused.</dd></div>
           </dl>
           <p class="fd__note"><span>Counter: millions of tokens, illustrative of about 8 to 10 billion a month, estimated.</span> <span class="fd__hint">Hover for a busy hour.</span> <button class="chip fd__replay" type="button" data-fd-replay aria-label="Replay the two requests" hidden>Replay</button></p>
         </figcaption>
@@ -67,7 +67,7 @@
       <div class="hero__stats">
         <dl class="scope">
             <div><dt>Tokens a month</dt><dd class="fig">8 to <span data-count-to="10">10</span> billion</dd><dd class="tag">estimated team usage</dd></div>
-            <div><dt>Long conversations at once</dt><dd class="fig"><span data-count-to="22">22</span></dd><dd class="tag">full 128K-token context, capacity on our GPUs</dd></div>
+            <div><dt>Long conversations at once</dt><dd class="fig">4 to 22</dd><dd class="tag">22 is configured capacity; 4 measured on our GPUs</dd></div>
             <div><dt>Team I lead</dt><dd class="fig">about <span data-count-to="10">10</span></dd><dd class="tag">engineers and designers, India and US</dd></div>
           </dl>
       </div>
